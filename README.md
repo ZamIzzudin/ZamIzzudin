@@ -7,8 +7,8 @@
   <h3>🔰 BASIC STATS 🔰</h3>
   <table>
    <tr>
-    <td>🏆 Level (22)</td>
-    <td>42,75% ████████████░░░░░░░░░░░░░░░░░░</td>
+    <td>🏆 Level (23)</td>
+    <td>20,75% ███████░░░░░░░░░░░░░░░░░░░░░░</td>
    </tr>
    <tr>
     <td>❤️ HP</td>
@@ -47,9 +47,10 @@
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="typescript" />
   <img src="https://img.shields.io/badge/Golang-white?style=for-the-badge&logo=go&logoColor=007ACC" alt="golang" />
   <img src="https://img.shields.io/badge/Python-ffdd54?style=for-the-badge&logo=python" alt="python" />
-  <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="rust" />
+  <img src="https://img.shields.io/badge/dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="dart" />
   <img src="https://img.shields.io/badge/Solidity-6F72C8?style=for-the-badge&logo=solidity&logoColor=white" alt="solidity" />
-  
+  <img src="https://img.shields.io/badge/Kotlin-f18e33?style=for-the-badge&logo=kotlin&logoColor=white" alt="kotlin" />
+
   <h4>Frameworks</h4>
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="react" />
   <img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" alt="vuejs" />
