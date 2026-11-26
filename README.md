@@ -24,7 +24,7 @@
    </tr>
    <tr>
     <td>⚔️ Guild</td>
-    <td>PT. Nutech Integrasi</td>
+    <td></td>
    </tr>
    <tr>
     <td>✨ Interest</td>
